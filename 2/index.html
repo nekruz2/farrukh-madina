@@ -241,7 +241,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);border-col
 .foot .wrap{position:relative;z-index:3}
 /* envelope intro */
 html.locked,html.locked body{overflow:hidden}
-.env{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px 16px;overflow:auto;background:radial-gradient(120% 80% at 50% 0%,#fff6ef 0%,var(--milk) 45%,var(--peach) 100%);transition:opacity .9s ease 1.5s,visibility 0s linear 2.4s}
+.env{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:24px 16px;overflow:auto;overscroll-behavior:contain;background:radial-gradient(120% 80% at 50% 0%,#fff6ef 0%,var(--milk) 45%,var(--peach) 100%);transition:opacity .9s ease 1.5s,visibility 0s linear 2.4s}
 .env.open{opacity:0;visibility:hidden}
 .env.gone{display:none}
 .env-card{position:relative;z-index:3;text-align:center;max-width:520px;width:100%}
@@ -582,13 +582,18 @@ function music(on){if(on){audio.volume=.55;audio.play().then(()=>{mus.classList.
 mus.addEventListener('click',()=>music(audio.paused));
 /* envelope */
 const env=document.getElementById('env'),envBtn=document.getElementById('env-open');
-root.classList.add('locked');try{history.scrollRestoration='manual'}catch(e){}scrollTo(0,0);
+const toTop=()=>{const b=root.style.scrollBehavior;root.style.scrollBehavior='auto';scrollTo(0,0);document.body.scrollTop=0;root.scrollTop=0;root.style.scrollBehavior=b},isLocked=()=>root.classList.contains('locked');
+root.classList.add('locked');try{history.scrollRestoration='manual'}catch(e){}toTop();
+['load','pageshow'].forEach(t=>addEventListener(t,()=>{if(isLocked())toTop()}));
+addEventListener('scroll',()=>{if(isLocked()&&scrollY)toTop()},{passive:true});
+env.addEventListener('touchmove',e=>{if(env.scrollHeight<=env.clientHeight+1)e.preventDefault()},{passive:false});
+env.addEventListener('wheel',e=>{if(env.scrollHeight<=env.clientHeight+1)e.preventDefault()},{passive:false});
 env.querySelectorAll('.env-lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
-function openEnv(withMusic){if(env.classList.contains('open'))return;env.classList.add('open');root.classList.remove('locked');if(withMusic)music(true);
+function openEnv(withMusic,kbd){if(env.classList.contains('open'))return;env.classList.add('open');toTop();root.classList.remove('locked');toTop();requestAnimationFrame(toTop);if(withMusic)music(true);
  const done=()=>{env.classList.add('gone');env.setAttribute('aria-hidden','true')};if(reduce)done();else setTimeout(done,2500);
- const m=document.querySelector('.top .mono');if(m)m.focus({preventScroll:true})}
-envBtn.addEventListener('click',()=>openEnv(true));
-env.addEventListener('keydown',e=>{if(e.key==='Escape')openEnv(false);if(e.key==='Tab'){const f=[...env.querySelectorAll('button')];const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
+ const m=document.querySelector('.top .mono');if(kbd&&m)m.focus({preventScroll:true});else if(document.activeElement)document.activeElement.blur()}
+envBtn.addEventListener('click',ev=>openEnv(true,ev.detail===0));
+env.addEventListener('keydown',e=>{if(e.key==='Escape')openEnv(false,true);if(e.key==='Tab'){const f=[...env.querySelectorAll('button')];const i=f.indexOf(document.activeElement);if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus()}}});
 
 /* film slideshow */
 const S=[['k-d3','Борон','Дождь'],['k-k1','Қаҳвахона','Кафе'],['k-11','Соҳил','Набережная'],['k-17','Садбаргҳо','Розы'],['k-20','Шом','Вечер'],['k-24e','Рақс','Танец'],['k-25e','Ғуруб','Закат'],['g-stairs','Рӯзи мо','Наш день'],['g-rings','Ваъда','Обещание'],['g-dance','Рақси аввал','Первый танец'],['g-roof','Бо ҳам','Вместе']];
