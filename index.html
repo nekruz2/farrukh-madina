@@ -942,7 +942,7 @@ html.env-wait .hero-text, html.env-wait .portrait-area { animation-play-state: p
 .env.opening .env-letter { transform: translateY(-46%); }
 @media (max-height: 620px) { .env-card { --w: min(300px, 70vw); } .env .eyebrow { margin-bottom: 14px; } }
 </style>
-<script>document.documentElement.classList.add("env-wait","env-lock")</script>
+<script>document.documentElement.classList.add("env-wait","env-lock");try{if("scrollRestoration" in history)history.scrollRestoration="manual"}catch(e){}</script>
 </head>
 <body>
 <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -2116,15 +2116,18 @@ html.env-wait .hero-text, html.env-wait .portrait-area { animation-play-state: p
   var btn = document.getElementById('envOpen');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var opened = false;
+  function toTop() { if (!location.hash) { try { window.scrollTo({ top: 0, left: 0, behavior: 'instant' }); } catch (e) { window.scrollTo(0, 0); } } }
+  toTop();
   function open() {
     if (opened) return;
     opened = true;
+    toTop();
     var musicButton = document.getElementById('musicButton');
     var audio = document.getElementById('music');
     if (musicButton && audio && audio.paused) musicButton.click();
     env.classList.add('opening');
     setTimeout(function () { env.classList.add('leaving'); root.classList.remove('env-wait'); }, reduce ? 0 : 1250);
-    setTimeout(function () { root.classList.remove('env-lock'); env.parentNode && env.parentNode.removeChild(env); }, reduce ? 0 : 2000);
+    setTimeout(function () { toTop(); root.classList.remove('env-lock'); env.parentNode && env.parentNode.removeChild(env); toTop(); requestAnimationFrame(toTop); setTimeout(toTop, 120); }, reduce ? 0 : 2000);
   }
   btn.addEventListener('click', open);
   document.getElementById('envCard').addEventListener('click', open);
