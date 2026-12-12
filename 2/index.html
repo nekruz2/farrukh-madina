@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Фаррух и Мадина</title>
+<meta name="claude:search" content="Свадебный сайт-приглашение для гостей пары Фаррух и Мадина: имена, дата и обратный отсчёт до тоя, история любви по главам, фильм, памятный диск, дресс-код, программа дня, место с картой, пожелания и анкета гостя. Нежные персиковые и шалфейные тона, рукописные шрифты, падающие лепестки урюка и параллакс. Тексты на таджикском и русском.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cream:#fffaf5;--milk:#fdf3ea;--peach:#f8e0d2;--blush:#efc3b4;--apricot:#e39a80;--sage:#b7c4aa;--sage-d:#52695a;--night:#2c3a31;--ink:#3a2d2a;--muted:#7b6a64;--gold:#c9a37d;--line:rgba(201,163,125,.55);--script:"Great Vibes","Segoe Script",cursive;--serif:"Cormorant Garamond","Cormorant",Georgia,serif;--sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px;background:var(--cream)}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:root:not(.ru) body [lang=ru],:root.ru body [lang=tg]{display:none!important}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0;color:var(--sage-d)}
+h2{font-size:clamp(36px,5.2vw,52px)}
+h3{font-size:clamp(26px,3vw,32px)}
+p{margin:0 0 1em}
+.band{position:relative;padding-block:clamp(64px,9vw,128px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto;position:relative}
+.head{text-align:center;max-width:680px;margin:0 auto clamp(40px,6vw,72px)}
+.head p{color:var(--muted);font-size:17px;margin-top:18px}
+.kick{display:block;font:italic 400 clamp(22px,2.4vw,26px)/1.2 var(--serif);color:var(--apricot);margin-bottom:10px}
+.orn{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold);margin:18px auto 0}
+.orn::before,.orn::after{content:"";height:1px;width:min(90px,18vw);background:var(--line)}
+.orn svg{width:22px;height:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 26px;border-radius:999px;border:1px solid var(--sage-d);background:var(--sage-d);color:#fff;font:500 15px/1 var(--sans);letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:background .25s,color .25s,transform .25s}
+.btn:hover{background:#435749;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--sage-d)}
+.btn.ghost:hover{background:rgba(82,105,90,.08)}
+:focus-visible{outline:2px solid var(--apricot);outline-offset:3px}
+
+/* header */
+.top{position:absolute;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:18px;padding:16px max(5vw,16px);padding-top:max(16px,env(safe-area-inset-top,0px))}
+.mono{font:400 34px/1 var(--script);color:var(--sage-d);text-decoration:none;margin-right:auto;white-space:nowrap}
+.top nav{display:flex;gap:22px;font-size:14px}
+.top nav a{text-decoration:none;color:var(--ink);opacity:.8}
+.top nav a:hover{opacity:1;color:var(--sage-d)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:rgba(255,250,245,.7)}
+.lang button{border:0;background:none;font:600 13px/1 var(--sans);color:var(--muted);min-width:44px;min-height:36px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--sage-d);color:#fff}
+.mus{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(255,250,245,.7);color:var(--sage-d);display:grid;place-items:center;cursor:pointer}
+.mus svg{width:18px;height:18px}
+.mus.on{background:var(--sage-d);color:#fff}
+@media(max-width:980px){.top nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:100svh;background:radial-gradient(120% 80% at 80% 10%,#fde9dd 0,var(--peach) 45%,#f6d6c6 100%);overflow:hidden;display:grid;align-items:center;padding:96px max(5vw,16px) 64px}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:160px;background:linear-gradient(transparent,var(--cream));pointer-events:none}
+.petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.hero-in{position:relative;z-index:3;max-width:1240px;width:100%;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,6vw,96px);align-items:center}
+.hero-txt{text-align:center}
+.eyebrow{font:italic 400 clamp(22px,2.6vw,30px)/1.2 var(--serif);color:var(--muted)}
+.names{font:400 clamp(64px,10.5vw,132px)/1 var(--script);color:var(--sage-d);margin:18px 0 8px;font-weight:400}
+.names .amp{display:block;font:italic 400 .42em/1.1 var(--serif);color:var(--apricot);margin:.05em 0}
+.date{display:flex;align-items:center;justify-content:center;gap:18px;font:500 clamp(24px,2.8vw,32px)/1 var(--serif);letter-spacing:.12em;color:var(--ink);margin-top:14px}
+.date::before,.date::after{content:"";height:1px;width:min(72px,14vw);background:var(--gold)}
+.place{margin:14px 0 28px;color:var(--muted);font-size:16px}
+.count{display:flex;justify-content:center;gap:clamp(10px,2vw,22px);margin:0 auto 32px}
+.count div{min-width:70px;padding:12px 6px 10px;border:1px solid var(--line);border-radius:999px 999px 18px 18px;background:rgba(255,250,245,.55)}
+.count b{display:block;font:500 clamp(30px,3.6vw,40px)/1 var(--serif);color:var(--sage-d)}
+.count span{font-size:13px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.archwrap{position:relative;width:min(100%,500px);margin:0 auto}
+.archwrap::before{content:"";position:absolute;inset:-14px;border:1px solid var(--gold);border-radius:1000px 1000px 26px 26px;opacity:.8}
+.arch{position:relative;aspect-ratio:3/4;border-radius:1000px 1000px 18px 18px;overflow:hidden;background:var(--blush);box-shadow:0 40px 80px -40px rgba(120,70,50,.45)}
+.arch img,.plx img{position:absolute;left:0;width:100%;height:118%;top:-9%;object-fit:cover;will-change:transform}
+.sprig{position:absolute;width:120px;color:var(--sage-d);opacity:.55;z-index:4}
+@media(max-width:860px){
+ .hero{padding-top:84px}
+ .hero-in{grid-template-columns:minmax(0,1fr);gap:40px}
+ .archwrap{width:min(68vw,340px)}
+ .names{font-size:clamp(58px,17vw,84px);margin-top:8px}
+ .hero-pic{order:-1}
+ .count div{min-width:62px}
+}
+
+/* invitation */
+.invite{background:var(--cream)}
+.inv{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:center;max-width:1100px;margin:0 auto}
+.oval{position:relative;aspect-ratio:4/5;border-radius:50%;overflow:hidden;box-shadow:0 30px 60px -36px rgba(90,60,40,.5)}
+.ovalwrap{position:relative;max-width:420px;margin:0 auto;width:100%}
+.ovalwrap::before{content:"";position:absolute;inset:-12px;border:1px solid var(--line);border-radius:50%}
+.inv p{font-size:clamp(17px,1.5vw,19px);max-width:60ch}
+.inv .lead{font:400 clamp(24px,2.4vw,30px)/1.4 var(--serif);color:var(--ink)}
+.sign{font:400 clamp(40px,4.4vw,56px)/1 var(--script);color:var(--apricot);margin-top:10px}
+@media(max-width:860px){.inv{grid-template-columns:minmax(0,1fr);text-align:center}.inv p{margin-inline:auto}}
+
+/* story */
+.story{background:linear-gradient(var(--cream),var(--milk) 30%,var(--milk) 70%,var(--cream))}
+.chs{position:relative;max-width:1180px;margin:0 auto}
+.chs::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(transparent,var(--line) 6%,var(--line) 94%,transparent)}
+.ch{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,110px);align-items:center;margin-bottom:clamp(48px,6vw,84px)}
+.ch:last-child{margin-bottom:0}
+.ch::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--cream);border:1px solid var(--gold);box-shadow:0 0 0 5px var(--milk)}
+.ch:nth-child(even) .ch-pic{order:2}
+.ch-pic{position:relative}
+.ch-pic .plx{position:relative;aspect-ratio:3/2;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(90,60,40,.55)}
+.ch-pic .plx.tall{aspect-ratio:5/6;border-radius:1000px 1000px 22px 22px}
+.ch-txt .where{font:italic 400 21px/1.3 var(--serif);color:var(--apricot);display:block;margin-bottom:10px}
+.ch-txt h3{margin-bottom:16px}
+.ch-txt p{font-size:17px;max-width:46ch;color:#4b3d39}
+.pol{display:flex;gap:0;justify-content:center;padding:10px 0}
+.pol figure{margin:0;background:#fff;padding:10px 10px 4px;box-shadow:0 18px 40px -22px rgba(70,40,30,.5);width:58%}
+.pol figure:first-child{transform:rotate(-4deg);margin-right:-8%}
+.pol figure:last-child{transform:rotate(3.5deg) translateY(24px)}
+.pol img{aspect-ratio:4/3;height:auto;object-fit:cover;width:100%}
+.pol figcaption{font:400 26px/1.4 var(--script);color:var(--muted);text-align:center;padding-top:6px}
+@media(max-width:860px){
+ .chs::before,.ch::after{display:none}
+ .ch{grid-template-columns:minmax(0,1fr);gap:28px;text-align:center}
+ .ch:nth-child(even) .ch-pic{order:0}
+ .ch-txt p{margin-inline:auto}
+ .pol figure{width:62%}
+ .pol figure:first-child figcaption{padding-right:18%;font-size:23px}
+ .pol figure:last-child figcaption{font-size:23px}
+}
+
+/* parallax quote */
+.qband{position:relative;min-height:min(78vh,720px);display:grid;place-items:center;overflow:hidden;padding:64px max(5vw,16px)}
+.qband .plx{position:absolute;inset:0}
+.qband .plx img{height:130%;top:-15%}
+.qband::before,.qband::after{content:"";position:absolute;left:0;right:0;height:28%;z-index:1;pointer-events:none}
+.qband::before{top:0;background:linear-gradient(var(--cream),rgba(255,250,245,0))}
+.qband::after{bottom:0;background:linear-gradient(rgba(44,58,49,0),var(--night))}
+.qcard{position:relative;z-index:2;max-width:720px;text-align:center;background:rgba(255,250,245,.86);border-radius:1000px 1000px 28px 28px;padding:clamp(60px,8vw,96px) clamp(24px,5vw,64px) clamp(36px,5vw,56px);box-shadow:0 30px 80px -40px rgba(40,30,20,.5)}
+.qcard blockquote{margin:0;font:italic 400 clamp(26px,3.2vw,38px)/1.3 var(--serif);color:var(--ink)}
+.qcard .sign{font-size:clamp(34px,3.6vw,44px)}
+
+/* film */
+.film{background:var(--night);color:#f4ebe3;border-radius:0 0 50% 50%/0 0 80px 80px;z-index:1}
+.film h2{color:#f8e9dd}
+.film .head p{color:#cdbfb5}
+.screen{position:relative;max-width:1080px;margin:0 auto;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#1d2620;box-shadow:0 50px 100px -50px rgba(0,0,0,.8);outline:1px solid rgba(201,163,125,.35);outline-offset:10px}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.slide img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.slide.on{opacity:1}
+.slide.on img{animation:kb 5.2s ease-out forwards}
+@keyframes kb{to{transform:scale(1.12) translate(-1.5%,-1%)}}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 6% 26px;background:linear-gradient(transparent,rgba(20,26,22,.75));font:400 clamp(32px,4vw,52px)/1 var(--script);color:#fff}
+.poster{position:absolute;inset:0;z-index:3;display:grid;place-items:center;text-align:center;background:linear-gradient(rgba(28,36,31,.15),rgba(28,36,31,.55));transition:opacity .6s}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}
+.poster .t{font:400 clamp(40px,6vw,80px)/1 var(--script);color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.poster .s{font:italic 400 clamp(18px,2vw,24px)/1.3 var(--serif);color:#fbefe6;margin:8px 0 22px}
+.play{width:84px;height:84px;border-radius:50%;border:1px solid rgba(255,255,255,.8);background:rgba(255,250,245,.92);color:var(--sage-d);display:grid;place-items:center;cursor:pointer;margin:0 auto;transition:transform .3s}
+.play:hover{transform:scale(1.06)}
+.play svg{width:28px;height:28px;margin-left:4px}
+.screen.playing .poster{opacity:0;pointer-events:none}
+.stop{position:absolute;z-index:4;top:14px;right:14px;min-height:40px;padding:8px 16px;border-radius:999px;border:0;background:rgba(255,250,245,.85);color:var(--sage-d);font:600 13px/1 var(--sans);cursor:pointer;display:none}
+.screen.playing .stop{display:block}
+.fnote{max-width:640px;margin:26px auto 0;text-align:center;font-size:14px;color:#b9aba1}
+
+/* dvd */
+.dvd{background:radial-gradient(80% 70% at 30% 40%,#fbe3d6,var(--cream) 70%);margin-top:-80px;padding-top:calc(clamp(64px,9vw,128px) + 80px)}
+.dv{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(40px,7vw,100px);align-items:center;max-width:1160px;margin:0 auto}
+.mock .plx{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(90,60,40,.6)}
+.mock{position:relative}
+.mock::before{content:"";position:absolute;inset:-12px;border:1px solid var(--line);border-radius:30px}
+.dv ul{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}
+.dv li{display:flex;gap:12px;align-items:flex-start;font-size:16px}
+.dv li::before{content:"";flex:none;width:8px;height:8px;margin-top:9px;border-radius:50%;background:var(--apricot)}
+.dv p{font-size:17px;max-width:52ch}
+@media(max-width:860px){.film{border-radius:0 0 50% 50%/0 0 40px 40px}.dvd{margin-top:-40px;padding-top:calc(clamp(64px,9vw,128px) + 40px)}.dv{grid-template-columns:minmax(0,1fr)}.dv .txt{text-align:center}.dv p{margin-inline:auto}.dv ul{justify-items:center}}
+
+/* program */
+.prog{background:linear-gradient(var(--cream),var(--peach))}
+.steps{list-style:none;margin:0 auto;padding:0;max-width:1180px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;position:relative}
+.steps::before{content:"";position:absolute;left:10%;right:10%;top:38px;height:1px;background:var(--line)}
+.steps li{text-align:center;position:relative}
+.steps .tm{display:grid;place-items:center;width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:var(--cream);border:1px solid var(--gold);font:500 22px/1 var(--serif);color:var(--sage-d);position:relative}
+.steps h3{font-size:24px;margin-bottom:8px}
+.steps p{font-size:15px;color:var(--muted);margin:0}
+@media(max-width:900px){.steps{grid-template-columns:minmax(0,1fr);max-width:460px;gap:28px}.steps::before{left:37px;right:auto;top:20px;bottom:20px;width:1px;height:auto}.steps li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:18px;text-align:left;align-items:center}.steps .tm{margin:0}}
+
+/* venue */
+.venue{background:linear-gradient(var(--peach),var(--cream))}
+.vn{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);max-width:1180px;margin:0 auto;border-radius:28px;overflow:hidden;background:var(--cream);box-shadow:0 40px 90px -50px rgba(80,50,40,.5)}
+.vn .plx{position:relative;min-height:420px}
+.vn .info{padding:clamp(28px,5vw,60px)}
+.vn h3{font-size:clamp(32px,3.4vw,42px);margin:6px 0 18px}
+.vn dl{margin:0 0 26px;display:grid;gap:14px}
+.vn dt{font-size:13px;color:var(--muted)}
+.vn dd{margin:0;font:500 20px/1.3 var(--serif);color:var(--ink)}
+.vn .note{font-size:13px;color:var(--muted);margin-top:18px}
+@media(max-width:860px){.vn{grid-template-columns:minmax(0,1fr)}.vn .plx{min-height:0;aspect-ratio:16/10}}
+
+/* wishes */
+.wish{background:var(--cream)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:1000px;margin:0 auto}
+.card{background:var(--milk);border-radius:1000px 1000px 22px 22px;padding:56px 24px 30px;text-align:center;border:1px solid rgba(201,163,125,.3)}
+.card svg{width:44px;height:44px;color:var(--apricot);margin:0 auto 18px;display:block}
+.card h3{font-size:25px;margin-bottom:12px}
+.card p{font-size:15px;color:#5d4d48;margin:0}
+@media(max-width:860px){.cards{grid-template-columns:minmax(0,1fr);max-width:460px}}
+
+/* rsvp */
+.rsvp{background:radial-gradient(90% 70% at 50% 0,#fbe7dc,var(--peach) 60%,#f3d3c3)}
+.form{max-width:640px;margin:0 auto;background:var(--cream);border-radius:1000px 1000px 28px 28px;padding:clamp(80px,10vw,110px) clamp(22px,5vw,56px) clamp(30px,5vw,48px);box-shadow:0 40px 90px -50px rgba(110,60,40,.55);position:relative}
+.form .head{margin-bottom:34px}
+.fld{display:grid;gap:8px;margin-bottom:20px}
+.fld>span,.fld legend{font-size:14px;color:var(--muted);padding:0}
+fieldset{border:0;margin:0 0 20px;padding:0}
+input[type=text],select,textarea{width:100%;font:16px/1.4 var(--sans);color:var(--ink);background:#fff;border:1px solid #e6d6cb;border-radius:14px;padding:13px 16px;min-height:48px}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);border-color:var(--sage-d)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.opts label{position:relative}
+.opts input{position:absolute;opacity:0}
+.opts label>span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;padding:10px 14px;border:1px solid #e6d6cb;border-radius:14px;background:#fff;cursor:pointer;font-size:15px}
+.opts input:checked+span{border-color:var(--sage-d);background:#eef2ea;color:var(--sage-d);font-weight:600}
+.opts input:focus-visible+span{outline:2px solid var(--apricot);outline-offset:2px}
+.form .btn{width:100%;margin-top:6px}
+.thanks{text-align:center;padding:10px 0}
+.thanks .sign{font-size:48px}
+.thanks p{color:#5d4d48}
+@media(max-width:480px){.opts{grid-template-columns:minmax(0,1fr)}}
+
+/* gallery */
+.gal{background:var(--cream);padding-inline:0}
+.gal .head{padding-inline:16px}
+.strip{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px max(5vw,16px) 18px;scrollbar-width:thin}
+.strip figure{flex:none;margin:0;scroll-snap-align:center;height:clamp(300px,52vh,520px);border-radius:20px;overflow:hidden}
+.strip img{height:100%;width:auto;max-width:none;object-fit:cover}
+.gnav{display:flex;justify-content:center;gap:12px;margin-top:18px}
+.gnav button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--milk);color:var(--sage-d);cursor:pointer;display:grid;place-items:center}
+.gnav svg{width:18px;height:18px}
+
+/* footer */
+.foot{position:relative;background:var(--night);color:#efe3d8;text-align:center;overflow:hidden;padding-block:clamp(90px,12vw,150px) 40px}
+.foot .names{color:#f8e6da;margin:0}
+.foot .names .amp{color:var(--blush)}
+.foot .date{color:#f3e7dd}
+.foot .date::before,.foot .date::after{background:var(--gold)}
+.foot .bye{font:italic 400 24px/1.3 var(--serif);margin:26px 0 60px;color:#e8d8cc}
+.foot small{display:block;max-width:560px;margin:0 auto;font-size:13px;color:#a99d93;position:relative;z-index:3}
+.foot .wrap{position:relative;z-index:3}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.slide.on img{animation:none}.btn,.play{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="mono" href="#top" aria-label="Фаррух & Мадина">Ф &amp; М</a>
+  <nav aria-label="Бахшҳо">
+    <a href="#story"><span lang="tg">Қисса</span><span lang="ru">История</span></a>
+    <a href="#film"><span lang="tg">Филм</span><span lang="ru">Фильм</span></a>
+    <a href="#program"><span lang="tg">Барнома</span><span lang="ru">Программа</span></a>
+    <a href="#venue"><span lang="tg">Ҷой</span><span lang="ru">Место</span></a>
+    <a href="#wishes"><span lang="tg">Хоҳишҳо</span><span lang="ru">Пожелания</span></a>
+    <a href="#rsvp"><span lang="tg">Анкета</span><span lang="ru">Анкета</span></a>
+  </nav>
+  <button class="mus" id="mus" type="button" aria-pressed="false" aria-label="Мусиқӣ / Музыка"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></button>
+  <div class="lang" role="group" aria-label="Забон / Язык">
+    <button type="button" id="l-tg" aria-pressed="true">ТҶ</button>
+    <button type="button" id="l-ru" aria-pressed="false">РУ</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <canvas class="petals" data-n="26"></canvas>
+  <div class="hero-in">
+    <div class="hero-pic">
+      <div class="archwrap"><div class="arch" data-plx=".07"><img src="img/g-hero.jpg" alt="Фаррух ва Мадина дар боғ" width="900" height="1200"></div></div>
+    </div>
+    <div class="hero-txt">
+      <div class="eyebrow"><span lang="tg">Мо оиладор мешавем</span><span lang="ru">Мы женимся</span></div>
+      <h1 class="names">Фаррух<span class="amp">&amp;</span>Мадина</h1>
+      <div class="date">24 · 04 · 2027</div>
+      <p class="place"><span lang="tg">Шанбе, соати 17:00 · Исфара</span><span lang="ru">Суббота, 17:00 · Исфара</span></p>
+      <div class="count" id="count" aria-live="off">
+        <div><b id="c-d">0</b><span id="u-d">рӯз</span></div>
+        <div><b id="c-h">0</b><span id="u-h">соат</span></div>
+        <div><b id="c-m">0</b><span id="u-m">дақиқа</span></div>
+        <div><b id="c-s">0</b><span id="u-s">сония</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#rsvp"><span lang="tg">Анкетаро пур кунед</span><span lang="ru">Заполнить анкету</span></a>
+        <a class="btn ghost" href="#film"><span lang="tg">Филми мо</span><span lang="ru">Наш фильм</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band invite">
+  <div class="inv">
+    <div class="ovalwrap"><div class="oval plx" data-plx=".05"><img src="img/g-flowers.jpg" alt="" loading="lazy" width="1600" height="900" style="object-position:50% 40%"></div></div>
+    <div>
+      <span class="kick"><span lang="tg">Даъватнома</span><span lang="ru">Приглашение</span></span>
+      <h2><span lang="tg">Азизони мо</span><span lang="ru">Дорогие наши</span></h2>
+      <div class="orn" style="justify-content:flex-start;margin:20px 0 26px"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3c1.2 2.4 1.2 4.3 0 6-1.2-1.7-1.2-3.6 0-6zm0 18c-1.2-2.4-1.2-4.3 0-6 1.2 1.7 1.2 3.6 0 6zM3 12c2.4-1.2 4.3-1.2 6 0-1.7 1.2-3.6 1.2-6 0zm18 0c-2.4 1.2-4.3 1.2-6 0 1.7-1.2 3.6-1.2 6 0z"/><circle cx="12" cy="12" r="1.6"/></svg></div>
+      <p class="lead"><span lang="tg">Ҳар баҳор Исфара дар шукуфаи зардолу ғарқ мешавад. Ҳамин баҳор мо оила барпо мекунем ва хеле шод мешавем, агар ин рӯзро бо мо ҷашн гиред.</span><span lang="ru">Каждую весну Исфара утопает в цвету урюка. Этой весной мы становимся семьёй и будем счастливы, если вы разделите этот день с нами.</span></p>
+      <p><span lang="tg">Дар поён барномаи шом, роҳ то ҷои ҷашн ва анкетаи хурдро меёбед. Лутфан онро то 1 апрел пур кунед.</span><span lang="ru">Ниже вы найдёте программу вечера, дорогу к месту праздника и небольшую анкету. Пожалуйста, заполните её до 1 апреля.</span></p>
+      <div class="sign">Фаррух &amp; Мадина</div>
+    </div>
+  </div>
+</section>
+
+<section class="band story" id="story">
+  <div class="head">
+    <span class="kick"><span lang="tg">Ду роҳ, як баҳор</span><span lang="ru">Две дороги, одна весна</span></span>
+    <h2><span lang="tg">Қиссаи мо</span><span lang="ru">Наша история</span></h2>
+  </div>
+  <div class="chs">
+    <article class="ch">
+      <div class="ch-pic">
+        <div class="pol">
+          <figure><img src="img/kid-school.jpg" alt="" loading="lazy" width="1000" height="750"><figcaption><span lang="tg">Мадина, 7 сола</span><span lang="ru">Мадина, 7 лет</span></figcaption></figure>
+          <figure><img src="img/kid-bike.jpg" alt="" loading="lazy" width="1000" height="750"><figcaption><span lang="tg">Фаррух, 9 сола</span><span lang="ru">Фаррух, 9 лет</span></figcaption></figure>
+        </div>
+      </div>
+      <div class="ch-txt">
+        <span class="where">Исфара</span>
+        <h3><span lang="tg">Пеш аз вохӯрӣ</span><span lang="ru">Задолго до встречи</span></h3>
+        <p><span lang="tg">Фаррух ва Мадина дар Исфара ба воя расидаанд, дар шаҳре, ки баҳорон боғҳояш аз гул сафед мешаванд. Дар он тирамоҳе, ки Мадина бо гулдастаи калон ба синфи якум рафт, Фаррух бо велосипед ҳамаи ҳавлиҳои гирду атрофро гашта баромада буд. Онҳо дар кӯчаҳои ҳамсоя калон мешуданд ва шояд борҳо аз назди ҳамдигар гузаштаанд. Вохӯрии онҳо ҳанӯз дар пеш буд.</span><span lang="ru">Фаррух и Мадина выросли в Исфаре, в городе, где весной сады становятся белыми от цветов. В ту осень, когда Мадина с огромным букетом пошла в первый класс, Фаррух уже объездил на велосипеде все дворы по соседству. Они росли на соседних улицах и, наверное, не раз проходили мимо друг друга. Их встреча была ещё впереди.</span></p>
+      </div>
+    </article>
+    <article class="ch">
+      <div class="ch-pic"><div class="plx" data-plx=".06"><img src="img/g-meet.jpg" alt="" loading="lazy" width="1600" height="900"></div></div>
+      <div class="ch-txt">
+        <span class="where"><span lang="tg">Баҳор, булвар</span><span lang="ru">Весна, бульвар</span></span>
+        <h3><span lang="tg">Зери зардолуи гулкарда</span><span lang="ru">Под цветущим урюком</span></h3>
+        <p><span lang="tg">Дар булвар танҳо як дарахти зардолу гул карда буд. Мадина ба шохаи он даст расонд, гулбаргҳо ба китфонаш рехтанд ва Фаррух, ки аз он ҷо мегузашт, ист кард. Фаррух то ҳол мегӯяд, ки баҳори ӯ маҳз дар ҳамон лаҳза оғоз ёфт.</span><span lang="ru">На бульваре цвело одно-единственное урюковое дерево. Мадина коснулась ветки, на плечи ей посыпались лепестки, и Фаррух, проходивший мимо, остановился. Он до сих пор говорит, что его весна началась именно в ту минуту.</span></p>
+      </div>
+    </article>
+    <article class="ch">
+      <div class="ch-pic"><div class="plx" data-plx=".06"><img src="img/g-walk.jpg" alt="" loading="lazy" width="1600" height="900"></div></div>
+      <div class="ch-txt">
+        <span class="where"><span lang="tg">Тобистон</span><span lang="ru">Лето</span></span>
+        <h3><span lang="tg">Шомҳо дар канори дарё</span><span lang="ru">Вечера у реки</span></h3>
+        <p><span lang="tg">Баъд шомҳо дар лаби дарё оғоз ёфтанд. Онҳо то пул мерафтанд ва бозмегаштанд, ва ҳар дафъа роҳ аз он ки мехостанд, кӯтоҳтар менамуд.</span><span lang="ru">Потом начались вечера на берегу. Они шли до моста и обратно, и каждый раз дорога казалась короче, чем им хотелось.</span></p>
+      </div>
+    </article>
+    <article class="ch">
+      <div class="ch-pic"><div class="plx tall" data-plx=".06"><img src="img/g-proposal.jpg" alt="" loading="lazy" width="1200" height="1500"></div></div>
+      <div class="ch-txt">
+        <span class="where"><span lang="tg">Боғи гулҳо</span><span lang="ru">Сад цветов</span></span>
+        <h3><span lang="tg">Савол</span><span lang="ru">Вопрос</span></h3>
+        <p><span lang="tg">Дар боғе, ки деворҳояш дар садбарг ғарқанд, Фаррух пурсид, ки оё Мадина зани ӯ мешавад. Мадина пеш аз он ки ӯ суханашро тамом кунад, ҷавоб дод.</span><span lang="ru">В саду, где стены утопают в розах, Фаррух спросил, станет ли она его женой. Мадина ответила раньше, чем он договорил.</span></p>
+      </div>
+    </article>
+    <article class="ch">
+      <div class="ch-pic"><div class="plx" data-plx=".06"><img src="img/g-roof.jpg" alt="" loading="lazy" width="1600" height="900"></div></div>
+      <div class="ch-txt">
+        <span class="where">24 · 04 · 2027</span>
+        <h3><span lang="tg">Рӯзи мо</span><span lang="ru">Наш день</span></h3>
+        <p><span lang="tg">Бисту чоруми апрел мо як оила мешавем. Мехоҳем, ки он бегоҳ ҳамаи онҳое, ки дӯсташон медорем, дар паҳлӯи мо бошанд.</span><span lang="ru">Двадцать четвёртого апреля мы станем семьёй. Нам хочется, чтобы в этот вечер рядом были все, кого мы любим.</span></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="qband">
+  <div class="plx" data-plx=".12"><img src="img/g-wisteria.jpg" alt="" loading="lazy" width="1600" height="900"></div>
+  <div class="qcard">
+    <blockquote><span lang="tg">Мо дар баҳор вохӯрдем. Бигзор ҳар баҳори мо ҳамин тавр оғоз ёбад.</span><span lang="ru">Мы встретились весной. Пусть каждая наша весна начинается так же.</span></blockquote>
+    <div class="sign">Фаррух &amp; Мадина</div>
+  </div>
+</section>
+
+<section class="band film" id="film">
+  <div class="head">
+    <span class="kick"><span lang="tg">Love story</span><span lang="ru">Love story</span></span>
+    <h2><span lang="tg">Филми мо</span><span lang="ru">Наш фильм</span></h2>
+    <p><span lang="tg">«Шукуфаи зардолу». Як дақиқа дар бораи он ки чӣ тавр мо якдигарро ёфтем.</span><span lang="ru">«Цветущий урюк». Минута о том, как мы нашли друг друга.</span></p>
+  </div>
+  <div class="screen" id="screen">
+    <div id="slides"></div>
+    <div class="poster">
+      <img src="img/g-roof.jpg" alt="" loading="lazy">
+      <div>
+        <div class="t"><span lang="tg">Шукуфаи зардолу</span><span lang="ru">Цветущий урюк</span></div>
+        <div class="s">Фаррух &amp; Мадина · 2027</div>
+        <button class="play" id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></button>
+      </div>
+    </div>
+    <button class="stop" id="stop" type="button"><span lang="tg">Бас</span><span lang="ru">Стоп</span></button>
+  </div>
+  <p class="fnote"><span lang="tg">Ҳоло дар ин ҷо пешнамоиш аз кадрҳо бо мусиқӣ аст. Филми пурра баъд аз монтаж дар ҳамин ҷо пайдо мешавад.</span><span lang="ru">Пока здесь показ кадров под музыку. Полный фильм появится на этом месте после монтажа.</span></p>
+</section>
+
+<section class="band dvd" id="dvd">
+  <div class="dv">
+    <div class="mock" id="mock"><div class="plx" data-plx=".05"><img src="img/dvd.jpg" alt="Кейс ва диск бо филми тӯй" loading="lazy" width="1600" height="900"></div></div>
+    <div class="txt">
+      <span class="kick"><span lang="tg">Барои хотира</span><span lang="ru">На память</span></span>
+      <h2><span lang="tg">Филм дар диски хотиравӣ</span><span lang="ru">Фильм на памятном диске</span></h2>
+      <p style="margin-top:22px"><span lang="tg">Чанд ҳафта пас аз тӯй филми рӯзи мо тайёр мешавад. Мо онро дар диски хотиравӣ нигоҳ медорем ва ба наздикон тӯҳфа мекунем, то ин баҳор дар хонаҳои шумо низ бимонад.</span><span lang="ru">Через несколько недель после тоя фильм о нашем дне будет готов. Мы сохраним его на памятном диске и подарим близким, чтобы эта весна осталась и в ваших домах.</span></p>
+      <ul>
+        <li><span lang="tg">Филми тӯйи мо ва love story «Шукуфаи зардолу»</span><span lang="ru">Фильм нашего тоя и love story «Цветущий урюк»</span></li>
+        <li><span lang="tg">Муқова ва нақши диск бо суратҳои мо</span><span lang="ru">Обложка и печать на диске с нашими фотографиями</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="band prog" id="program">
+  <div class="head">
+    <span class="kick">24 · 04 · 2027</span>
+    <h2><span lang="tg">Барномаи рӯз</span><span lang="ru">Программа дня</span></h2>
+  </div>
+  <ol class="steps">
+    <li><span class="tm">17:00</span><div><h3><span lang="tg">Пешвози меҳмонон</span><span lang="ru">Встреча гостей</span></h3><p><span lang="tg">Мусиқии зинда ва аввалин аксҳо дар назди девори гулҳо</span><span lang="ru">Живая музыка и первые фотографии у стены цветов</span></p></div></li>
+    <li><span class="tm">17:30</span><div><h3><span lang="tg">Маросим</span><span lang="ru">Церемония</span></h3><p><span lang="tg">Дар боғ, назди павилиони сафед</span><span lang="ru">В саду, у белого павильона</span></p></div></li>
+    <li><span class="tm">18:30</span><div><h3><span lang="tg">Зиёфати тӯй</span><span lang="ru">Праздничный ужин</span></h3><p><span lang="tg">Суханони наздикон ва шоми гарм дар боғ</span><span lang="ru">Слова близких и тёплый вечер в саду</span></p></div></li>
+    <li><span class="tm">20:30</span><div><h3><span lang="tg">Рақси аввал</span><span lang="ru">Первый танец</span></h3><p><span lang="tg">Баъд рақс барои ҳама</span><span lang="ru">А потом танцуют все</span></p></div></li>
+    <li><span class="tm">22:00</span><div><h3><span lang="tg">Торти арӯсӣ</span><span lang="ru">Свадебный торт</span></h3><p><span lang="tg">Ва чароғҳо дар боғ то нисфи шаб</span><span lang="ru">И огни в саду до полуночи</span></p></div></li>
+  </ol>
+</section>
+
+<section class="band venue" id="venue">
+  <div class="vn">
+    <div class="plx" data-plx=".05"><img src="img/g-dance.jpg" alt="" loading="lazy" width="1600" height="900"></div>
+    <div class="info">
+      <span class="kick"><span lang="tg">Ҷои тӯй</span><span lang="ru">Где пройдёт той</span></span>
+      <h3><span lang="tg">Боғи «Шукуфа»</span><span lang="ru">Сад «Шукуфа»</span></h3>
+      <dl>
+        <div><dt><span lang="tg">Сана ва вақт</span><span lang="ru">Дата и время</span></dt><dd><span lang="tg">Шанбе, 24 апрели 2027, соати 17:00</span><span lang="ru">Суббота, 24 апреля 2027, 17:00</span></dd></div>
+        <div><dt><span lang="tg">Суроға</span><span lang="ru">Адрес</span></dt><dd><span lang="tg">Шаҳри Исфара</span><span lang="ru">Город Исфара</span></dd></div>
+        <div><dt><span lang="tg">Мошин</span><span lang="ru">Парковка</span></dt><dd><span lang="tg">Ҷои истгоҳ дар назди даромадгоҳ</span><span lang="ru">У главного входа</span></dd></div>
+      </dl>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Isfara%2C%20Tajikistan" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span lang="tg">Харитаро кушодан</span><span lang="ru">Открыть карту</span></a>
+      <p class="note"><span lang="tg">Сана, вақт ва ҷой барои намуна навишта шудаанд.</span><span lang="ru">Дата, время и место указаны для примера.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band wish" id="wishes">
+  <div class="head">
+    <span class="kick"><span lang="tg">Барои меҳмонони азиз</span><span lang="ru">Для дорогих гостей</span></span>
+    <h2><span lang="tg">Хоҳишҳои мо</span><span lang="ru">Наши пожелания</span></h2>
+  </div>
+  <div class="cards">
+    <div class="card"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M24 12c-4-3-10-4-16-3v27c6-1 12 0 16 3 4-3 10-4 16-3V9c-6-1-12 0-16 3z"/><path d="M24 12v27"/></svg><h3><span lang="tg">Ба ҷои гул</span><span lang="ru">Вместо цветов</span></h3><p><span lang="tg">Ба ҷои гулдаста ба мо китоберо тӯҳфа кунед, ки худатон дӯст медоред, ва дар саҳифаи аввалаш чанд сатр нависед. Ҳамин тавр оилаи мо китобхонае пайдо мекунад, ки дар он садои шумо ҳаст.</span><span lang="ru">Вместо букета подарите нам книгу, которую любите сами, и напишите на первой странице пару строк. Так у нашей семьи появится библиотека, в которой звучат ваши голоса.</span></p></div>
+    <div class="card"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="15" y="6" width="18" height="34" rx="3"/><path d="M21 35h6"/><path d="M8 8l32 32"/></svg><h3><span lang="tg">Телефонҳо</span><span lang="ru">Телефоны</span></h3><p><span lang="tg">Рӯзи моро гурӯҳи наворбардорон сабт мекунад. Ҳангоми маросим ва рақси аввал телефонҳоро канор гузоред ва танҳо бо мо бошед.</span><span lang="ru">Наш день снимает команда операторов. Во время церемонии и первого танца отложите телефоны и просто будьте с нами.</span></p></div>
+    <div class="card"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 36V12l20-4v24"/><circle cx="13" cy="36" r="5"/><circle cx="33" cy="32" r="5"/></svg><h3><span lang="tg">Суруд барои рақс</span><span lang="ru">Песня для танцпола</span></h3><p><span lang="tg">Дар анкета суруде нависед, ки бо он шумо ҳатман ба рақс мебароед. Мо онро ба рӯйхати DJ илова мекунем.</span><span lang="ru">Напишите в анкете песню, под которую вы точно выйдете танцевать. Мы добавим её в плейлист диджея.</span></p></div>
+  </div>
+</section>
+
+<section class="band rsvp" id="rsvp">
+  <div class="form">
+    <div class="head">
+      <span class="kick"><span lang="tg">То 1 апрели 2027</span><span lang="ru">До 1 апреля 2027</span></span>
+      <h2><span lang="tg">Анкетаи меҳмон</span><span lang="ru">Анкета гостя</span></h2>
+      <p><span lang="tg">Барои мо муҳим аст бидонем, ки дар ин шом киро пешвоз мегирем.</span><span lang="ru">Нам важно знать, кого мы встретим в этот вечер.</span></p>
+    </div>
+    <form id="f" novalidate>
+      <label class="fld"><span><span lang="tg">Ному насаб</span><span lang="ru">Имя и фамилия</span></span><input type="text" id="f-name" autocomplete="name" required></label>
+      <fieldset>
+        <legend class="fld"><span lang="tg">Меоед?</span><span lang="ru">Вы придёте?</span></legend>
+        <div class="opts">
+          <label><input type="radio" name="go" id="f-yes" value="yes" checked><span><span lang="tg">Бо хурсандӣ меоям</span><span lang="ru">С радостью приду</span></span></label>
+          <label><input type="radio" name="go" id="f-no" value="no"><span><span lang="tg">Афсӯс, омада наметавонам</span><span lang="ru">К сожалению, не смогу</span></span></label>
+        </div>
+      </fieldset>
+      <label class="fld"><span><span lang="tg">Чанд нафар меоед?</span><span lang="ru">Сколько вас будет?</span></span><select id="f-num"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label class="fld"><span><span lang="tg">Суруд барои рақс</span><span lang="ru">Песня для танцпола</span></span><input type="text" id="f-song"></label>
+      <label class="fld"><span><span lang="tg">Табрик барои Фаррух ва Мадина</span><span lang="ru">Пожелание Фарруху и Мадине</span></span><textarea id="f-wish"></textarea></label>
+      <button class="btn" type="submit"><span lang="tg">Фиристодан</span><span lang="ru">Отправить</span></button>
+    </form>
+    <div class="thanks" id="thanks" hidden>
+      <div class="sign" id="t-name"></div>
+      <p><span lang="tg">Ташаккур! Ин саҳифаи намоишӣ аст, бинобар ин ҷавоби шумо ба ҳеҷ ҷо нарафт. Дар даъватномаи воқеӣ он рост ба Фаррух ва Мадина мерасад.</span><span lang="ru">Спасибо! Это демонстрационная страница, поэтому ваш ответ никуда не отправлен. В настоящем приглашении он сразу придёт Фарруху и Мадине.</span></p>
+      <button class="btn ghost" type="button" id="again"><span lang="tg">Боз як ҷавоб</span><span lang="ru">Ещё один ответ</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="band gal" id="gallery">
+  <div class="head">
+    <span class="kick">Love story</span>
+    <h2><span lang="tg">Лаҳзаҳо</span><span lang="ru">Мгновения</span></h2>
+  </div>
+  <div class="strip" id="strip" tabindex="0" aria-label="Галерея"></div>
+  <div class="gnav">
+    <button type="button" id="g-prev" aria-label="Назад"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button type="button" id="g-next" aria-label="Вперёд"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+<footer class="foot">
+  <canvas class="petals" data-n="18"></canvas>
+  <div class="wrap">
+    <div class="names">Фаррух<span class="amp">&amp;</span>Мадина</div>
+    <div class="date">24 · 04 · 2027</div>
+    <p class="bye"><span lang="tg">Бо муҳаббат интизори шумоем</span><span lang="ru">Ждём вас с любовью</span></p>
+  </div>
+  <small><span lang="tg">Қаҳрамонон, қисса ва кадрҳо бо зеҳни сунъӣ барои намоиши услуб сохта шудаанд.</span><span lang="ru">Герои, история и кадры созданы нейросетью, чтобы показать стиль.</span></small>
+</footer>
+
+<audio id="audio" src="music.mp3" preload="none" loop></audio>
+
+<script>
+{
+const root=document.documentElement;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* language */
+const U={tg:{d:'рӯз',h:'соат',m:'дақиқа',s:'сония'},ru:{d:['день','дня','дней'],h:['час','часа','часов'],m:['минута','минуты','минут'],s:['секунда','секунды','секунд']}};
+let lang='tg';
+const plural=(n,f)=>{const a=n%10,b=n%100;return f[(a===1&&b!==11)?0:(a>=2&&a<=4&&(b<10||b>=20))?1:2]};
+function setLang(l){lang=l;root.classList.toggle('ru',l==='ru');root.lang=l;document.getElementById('l-tg').setAttribute('aria-pressed',l==='tg');document.getElementById('l-ru').setAttribute('aria-pressed',l==='ru');try{localStorage.setItem('fm-lang',l)}catch(e){}tick()}
+document.getElementById('l-tg').addEventListener('click',()=>setLang('tg'));
+document.getElementById('l-ru').addEventListener('click',()=>setLang('ru'));
+
+/* countdown: 24.04.2027 17:00 Dushanbe (UTC+5) */
+const target=Date.UTC(2027,3,24,12,0,0);
+function tick(){let t=Math.max(0,target-Date.now())/1000;const v={d:Math.floor(t/86400),h:Math.floor(t%86400/3600),m:Math.floor(t%3600/60),s:Math.floor(t%60)};for(const k in v){document.getElementById('c-'+k).textContent=v[k];const u=U[lang][k];document.getElementById('u-'+k).textContent=typeof u==='string'?u:plural(v[k],u)}}
+let saved='tg';try{saved=localStorage.getItem('fm-lang')||'tg'}catch(e){}
+setLang(saved==='ru'?'ru':'tg');
+setInterval(tick,1000);
+
+/* music */
+const audio=document.getElementById('audio'),mus=document.getElementById('mus');
+function music(on){if(on){audio.volume=.55;audio.play().then(()=>{mus.classList.add('on');mus.setAttribute('aria-pressed','true')}).catch(()=>{})}else{audio.pause();mus.classList.remove('on');mus.setAttribute('aria-pressed','false')}}
+mus.addEventListener('click',()=>music(audio.paused));
+
+/* film slideshow */
+const S=[['g-meet','Вохӯрӣ','Встреча'],['g-walk','Сайр','Прогулка'],['g-wisteria','Боғ','Сад'],['g-stairs','Рӯзи мо','Наш день'],['g-rings','Ваъда','Обещание'],['g-flowers','Бо ҳам','Вместе'],['g-dance','Рақси аввал','Первый танец'],['g-roof','Ғуруб','Закат']];
+const slides=document.getElementById('slides');
+slides.innerHTML=S.map(s=>`<figure class="slide"><img src="img/${s[0]}.jpg" alt="" loading="lazy"><figcaption><span lang="tg">${s[1]}</span><span lang="ru">${s[2]}</span></figcaption></figure>`).join('');
+const screen=document.getElementById('screen');let si=-1,timer=null;
+function show(i){const all=slides.children;for(const el of all)el.classList.remove('on');if(i<all.length)all[i].classList.add('on')}
+function stop(){clearInterval(timer);timer=null;si=-1;show(99);screen.classList.remove('playing')}
+document.getElementById('play').addEventListener('click',()=>{screen.classList.add('playing');si=0;show(0);if(audio.paused)music(true);timer=setInterval(()=>{si++;if(si>=S.length){stop();return}show(si)},4200)});
+document.getElementById('stop').addEventListener('click',stop);
+
+/* gallery */
+const G=['g-hero','g-meet','g-walk','g-proposal','g-wisteria','g-stairs','g-rings','g-flowers','g-dance','dvd-table','g-roof'];
+const strip=document.getElementById('strip');
+strip.innerHTML=G.map(g=>`<figure><img src="img/${g}.jpg" alt="" loading="lazy"></figure>`).join('');
+const step=d=>{const w=strip.clientWidth*.7;strip.scrollBy({left:d*w,behavior:reduce?'auto':'smooth'})};
+document.getElementById('g-prev').addEventListener('click',()=>step(-1));
+document.getElementById('g-next').addEventListener('click',()=>step(1));
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+
+/* rsvp */
+const f=document.getElementById('f'),th=document.getElementById('thanks');
+f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('f-name');if(!n.value.trim()){n.focus();n.style.borderColor='#d0796a';return}n.style.borderColor='';document.getElementById('t-name').textContent=n.value.trim();f.hidden=true;th.hidden=false});
+document.getElementById('again').addEventListener('click',()=>{f.reset();f.hidden=false;th.hidden=true});
+
+/* parallax */
+const P=[...document.querySelectorAll('[data-plx]')];
+let ticking=false;
+function plx(){ticking=false;const vh=innerHeight;for(const el of P){const r=el.getBoundingClientRect();if(r.bottom<-50||r.top>vh+50)continue;const k=parseFloat(el.dataset.plx);const off=((r.top+r.height/2)-vh/2)*k;const img=el.querySelector('img');if(img)img.style.transform=`translate3d(0,${(-off).toFixed(1)}px,0)`}}
+if(!reduce){addEventListener('scroll',()=>{if(!ticking){ticking=true;requestAnimationFrame(plx)}},{passive:true});addEventListener('resize',plx);plx()}
+
+/* petals */
+const COLS=['#fde7e3','#f9d3cc','#fff4ef','#f5c6bd','#ffffff'];
+function petals(cv){const ctx=cv.getContext('2d');let W=0,H=0,dpr=Math.min(2,devicePixelRatio||1),run=false,ps=[];const N=+cv.dataset.n||20;
+ function size(){W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0)}
+ function mk(y){return{x:Math.random()*W,y:y??Math.random()*H,s:6+Math.random()*8,vy:.35+Math.random()*.7,vx:-.2+Math.random()*.5,a:Math.random()*6.3,va:-.02+Math.random()*.04,w:Math.random()*6.3,c:COLS[Math.random()*COLS.length|0],o:.55+Math.random()*.4}}
+ function draw(p){ctx.save();ctx.translate(p.x,p.y);ctx.rotate(p.a);ctx.scale(1,.55+.45*Math.abs(Math.cos(p.w)));ctx.globalAlpha=p.o;ctx.fillStyle=p.c;ctx.beginPath();ctx.moveTo(0,-p.s);ctx.bezierCurveTo(p.s*.9,-p.s*.6,p.s*.7,p.s*.7,0,p.s);ctx.bezierCurveTo(-p.s*.7,p.s*.7,-p.s*.9,-p.s*.6,-p.s*.18,-p.s*.82);ctx.lineTo(0,-p.s*.6);ctx.closePath();ctx.fill();ctx.restore()}
+ function frame(){if(!run)return;ctx.clearRect(0,0,W,H);for(const p of ps){p.y+=p.vy;p.x+=p.vx+Math.sin(p.w)*.4;p.a+=p.va;p.w+=.02;if(p.y>H+20)Object.assign(p,mk(-20));draw(p)}requestAnimationFrame(frame)}
+ size();ps=Array.from({length:N},()=>mk());
+ const io=new IntersectionObserver(es=>{for(const e of es){const was=run;run=e.isIntersecting;if(run&&!was)requestAnimationFrame(frame)}});io.observe(cv);
+ addEventListener('resize',size)}
+if(!reduce)document.querySelectorAll('.petals').forEach(petals);
+}
+</script>
+</body>
+</html>

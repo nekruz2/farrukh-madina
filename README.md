@@ -4,4 +4,5 @@
 
 Пара и все снимки вымышленные, анкета демонстрационная и никуда не отправляется.
 
-Сайт: https://nekruz2.github.io/farrukh-madina/
+- Версия 1: https://nekruz2.github.io/farrukh-madina/
+- Версия 2: https://nekruz2.github.io/farrukh-madina/2/
