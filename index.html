@@ -858,7 +858,91 @@ dialog[open] { animation: dialog-in .45s var(--ease); }
   .reveal.waiting { opacity: 1; transform: none; }
   [data-parallax] { --shift: 0px !important; }
 }
+
+/* ---------- Конверт при открытии (добавлено после генерации модели) ---------- */
+.env { display: none; }
+html.env-lock, html.env-lock body { overflow: hidden; }
+html.env-lock .env { display: flex; }
+html.env-wait .hero-text, html.env-wait .portrait-area { animation-play-state: paused; }
+.env {
+  position: fixed; inset: 0; z-index: 200;
+  align-items: center; justify-content: center;
+  padding: 24px 20px calc(24px + env(safe-area-inset-bottom));
+  background: radial-gradient(120% 90% at 50% 38%, var(--paper-light) 0%, var(--paper) 55%, var(--blush) 100%);
+  overscroll-behavior: contain; touch-action: none;
+  transition: opacity .75s var(--ease), transform .75s var(--ease);
+}
+.env.leaving { opacity: 0; transform: translateY(-4%); pointer-events: none; }
+.env-grain { opacity: .14; }
+.env-branch { position: absolute; width: clamp(150px, 22vw, 290px); aspect-ratio: 300 / 520; opacity: .92; pointer-events: none; }
+.env-branch.l { left: -2%; bottom: -6%; transform: rotate(-14deg); }
+@media (max-width: 600px) { .env-branch { width: 120px; } .env-branch.l { left: -8%; bottom: -9%; } .env-branch.r { right: -9%; top: -7%; } }
+.env-branch.r { right: -3%; top: -8%; transform: rotate(166deg); }
+.env-inner { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; width: 100%; max-width: 560px; animation: arrive 1.1s var(--ease) both; }
+.env .eyebrow { margin-bottom: clamp(20px, 4svh, 34px); }
+.env-card {
+  --w: min(360px, 78vw);
+  position: relative; width: var(--w); height: calc(var(--w) * .64);
+  perspective: 1100px; cursor: pointer;
+  filter: drop-shadow(0 22px 26px rgba(84, 34, 45, .16));
+}
+.env-back, .env-front, .env-flap, .env-letter { position: absolute; }
+.env-back { inset: 0; border-radius: 7px; background: linear-gradient(170deg, #ecdccd, #e4cfbe); }
+.env-letter {
+  left: 6%; right: 6%; top: 7%; height: 86%; z-index: 2;
+  display: flex; flex-direction: column; align-items: center; padding-top: 7%;
+  border-radius: 4px; background: var(--paper-light);
+  box-shadow: inset 0 0 0 1px rgba(177, 139, 92, .45), inset 0 0 0 6px var(--paper-light), inset 0 0 0 7px rgba(177, 139, 92, .3);
+  color: var(--wine); font: 400 calc(var(--w) * .1)/1 var(--script);
+  transition: transform .75s var(--ease) .55s;
+}
+.env-letter i { font-style: normal; color: var(--gold); margin: 0 .08em; }
+.env-letter small { display: block; margin-top: .55em; font: 600 calc(var(--w) * .028)/1 var(--sans); letter-spacing: .3em; color: var(--muted); }
+.env-front {
+  inset: 0; z-index: 3; border-radius: 7px;
+  background: linear-gradient(180deg, #f6ede4, #efe2d5);
+  clip-path: polygon(0 0, 50% 57%, 100% 0, 100% 100%, 0 100%);
+}
+.env-front::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(to top right, transparent 49.6%, rgba(177, 139, 92, .28) 50%, transparent 50.4%) left / 50% 100% no-repeat,
+              linear-gradient(to top left, transparent 49.6%, rgba(177, 139, 92, .28) 50%, transparent 50.4%) right / 50% 100% no-repeat;
+}
+.env-flap {
+  left: 0; right: 0; top: 0; height: 62%; z-index: 4;
+  transform-origin: 50% 0; transform-style: preserve-3d;
+  background: linear-gradient(180deg, #e9d6c5, #e1c9b5);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  border-radius: 7px 7px 0 0;
+  transition: transform .6s var(--ease) .2s, z-index 0s linear .5s;
+}
+.env-seal {
+  position: absolute; z-index: 5; left: 50%; top: 62%;
+  width: calc(var(--w) * .23); aspect-ratio: 1; margin: calc(var(--w) * -.115) 0 0 calc(var(--w) * -.115);
+  display: flex; align-items: center; justify-content: center; border-radius: 50%;
+  background: radial-gradient(circle at 36% 30%, #94434f, var(--wine) 52%, var(--wine-dark));
+  box-shadow: 0 0 0 3px rgba(112, 47, 60, .22), 0 6px 12px rgba(84, 34, 45, .32), inset 0 0 0 calc(var(--w) * .012) rgba(255, 236, 214, .18);
+  color: #f6e5cf; font: 400 calc(var(--w) * .056)/1 var(--script);
+  transition: transform .35s var(--ease), opacity .3s;
+}
+.env-seal i { font-style: normal; color: #e6c79a; margin: 0 .05em; }
+.env-names {
+  margin-top: clamp(26px, 5svh, 44px);
+  font: 500 clamp(42px, 9.5vw, 76px)/1 var(--serif); letter-spacing: -.04em; color: var(--wine);
+}
+.env-names span { font: 400 .62em/1 var(--script); letter-spacing: 0; color: var(--gold); margin: 0 .2em 0 .16em; }
+.env-mono { white-space: nowrap; }
+.env-date { margin-top: 12px; font: 500 clamp(13px, 1.2vw, 15px)/1.6 var(--sans); letter-spacing: .22em; color: var(--muted); }
+.env-open { margin-top: clamp(24px, 4.5svh, 38px); }
+.env-open:hover { background: var(--wine-dark); transform: translateY(-2px); box-shadow: 0 14px 30px rgba(84, 34, 45, .22); }
+.env-hint { display: flex; align-items: center; gap: 8px; margin-top: 14px; font-size: 13px; color: var(--muted); }
+.env-hint svg { width: 17px; height: 17px; stroke: currentColor; }
+.env.opening .env-seal { transform: scale(.4); opacity: 0; }
+.env.opening .env-flap { transform: rotateX(180deg); z-index: 1; }
+.env.opening .env-letter { transform: translateY(-46%); }
+@media (max-height: 620px) { .env-card { --w: min(300px, 70vw); } .env .eyebrow { margin-bottom: 14px; } }
 </style>
+<script>document.documentElement.classList.add("env-wait","env-lock")</script>
 </head>
 <body>
 <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
@@ -1104,6 +1188,25 @@ dialog[open] { animation: dialog-in .45s var(--ease); }
 </svg>
 
 <audio id="music" src="music.mp3" preload="none" loop></audio>
+<div class="env" id="envelope" role="dialog" aria-modal="true" aria-labelledby="envTitle">
+  <svg class="paper-grain env-grain" aria-hidden="true"><rect width="100%" height="100%" fill="url(#grain)"/></svg>
+  <svg class="env-branch l" viewBox="0 0 300 520" aria-hidden="true"><use href="#apricot-branch"/></svg>
+  <svg class="env-branch r" viewBox="0 0 300 520" aria-hidden="true"><use href="#apricot-branch"/></svg>
+  <div class="env-inner">
+    <p class="eyebrow">Вы приглашены на свадьбу</p>
+    <div class="env-card" id="envCard" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="env-letter"><span class="env-mono">Ф<i>&amp;</i>М</span><small>24 · 04 · 2027</small></div>
+      <div class="env-front"></div>
+      <div class="env-flap"></div>
+      <div class="env-seal"><span class="env-mono">Ф<i>&amp;</i>М</span></div>
+    </div>
+    <h2 class="env-names" id="envTitle">Фаррух<span>&amp;</span>Мадина</h2>
+    <p class="env-date">24 · 04 · 2027 · ИСФАРА</p>
+    <button class="primary env-open" id="envOpen" type="button">Открыть приглашение <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    <p class="env-hint"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#sound-on"/></svg>Приглашение откроется под музыку</p>
+  </div>
+</div>
 <div id="audioNotice" class="audio-notice" role="status" hidden></div>
 
 <header class="header" id="header">
@@ -2002,6 +2105,29 @@ dialog[open] { animation: dialog-in .45s var(--ease); }
     nameInput.focus({ preventScroll: true });
     $('#rsvp').scrollIntoView({ behavior: motion.matches ? 'auto' : 'smooth', block: 'start' });
   });
+})();
+</script>
+<script>
+/* Конверт: по нажатию включает музыку (браузеры дают звуку стартовать только после нажатия гостя) */
+(function () {
+  var env = document.getElementById('envelope');
+  if (!env) return;
+  var root = document.documentElement;
+  var btn = document.getElementById('envOpen');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var opened = false;
+  function open() {
+    if (opened) return;
+    opened = true;
+    var musicButton = document.getElementById('musicButton');
+    var audio = document.getElementById('music');
+    if (musicButton && audio && audio.paused) musicButton.click();
+    env.classList.add('opening');
+    setTimeout(function () { env.classList.add('leaving'); root.classList.remove('env-wait'); }, reduce ? 0 : 1250);
+    setTimeout(function () { root.classList.remove('env-lock'); env.parentNode && env.parentNode.removeChild(env); }, reduce ? 0 : 2000);
+  }
+  btn.addEventListener('click', open);
+  document.getElementById('envCard').addEventListener('click', open);
 })();
 </script>
 </body>
