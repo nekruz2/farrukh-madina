@@ -320,11 +320,11 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);border-col
       </div>
     </article>
     <article class="ch">
-      <div class="ch-pic"><div class="plx" data-plx=".06"><img src="img/k-13.jpg" alt="" loading="lazy" width="1600" height="900"></div></div>
+      <div class="ch-pic"><div class="plx" data-plx=".06"><img src="img/k-d3.jpg" alt="" loading="lazy" width="1600" height="900"></div></div>
       <div class="ch-txt">
-        <span class="where"><span lang="tg">Баҳор, булвар</span><span lang="ru">Весна, бульвар</span></span>
-        <h3><span lang="tg">Зери зардолуи гулкарда</span><span lang="ru">Под цветущим урюком</span></h3>
-        <p><span lang="tg">Дар булвар танҳо як дарахти зардолу гул карда буд. Мадина ба шохаи он даст расонд, гулбаргҳо ба китфонаш рехтанд ва Фаррух, ки аз он ҷо мегузашт, ист кард. Фаррух то ҳол мегӯяд, ки баҳори ӯ маҳз дар ҳамон лаҳза оғоз ёфт.</span><span lang="ru">На бульваре цвело одно-единственное урюковое дерево. Мадина коснулась ветки, на плечи ей посыпались лепестки, и Фаррух, проходивший мимо, остановился. Он до сих пор говорит, что его весна началась именно в ту минуту.</span></p>
+        <span class="where"><span lang="tg">Баҳор, борон</span><span lang="ru">Весна, ливень</span></span>
+        <h3><span lang="tg">Борони аввал</span><span lang="ru">Первый дождь</span></h3>
+        <p><span lang="tg">Онҳо баҳорон вохӯрданд, ва ҳамон рӯз болои шаҳр борони сахт борид. Чатр набуд, ва Фаррух рӯзномаро болои сари Мадина нигоҳ медошт, худаш то по тар шуда. Мадина механдид, ва ҳеҷ кадоме аз онҳо намехост, ки борон қатъ шавад.</span><span lang="ru">Они встретились весной, и в тот же день над городом хлынул ливень. Зонта не было, и Фаррух держал над Мадиной газету, а сам промок насквозь. Мадина смеялась, и обоим совсем не хотелось, чтобы дождь заканчивался.</span></p>
       </div>
     </article>
     <article class="ch">
@@ -530,7 +530,7 @@ function music(on){if(on){audio.volume=.55;audio.play().then(()=>{mus.classList.
 mus.addEventListener('click',()=>music(audio.paused));
 
 /* film slideshow */
-const S=[['k-d3','Борон','Дождь'],['k-k1','Қаҳвахона','Кафе'],['k-11','Соҳил','Набережная'],['k-13','Зардолу','Урюк'],['k-17','Садбаргҳо','Розы'],['k-20','Шом','Вечер'],['k-24e','Рақс','Танец'],['k-25e','Ғуруб','Закат'],['g-stairs','Рӯзи мо','Наш день'],['g-rings','Ваъда','Обещание'],['g-dance','Рақси аввал','Первый танец'],['g-roof','Бо ҳам','Вместе']];
+const S=[['k-d3','Борон','Дождь'],['k-k1','Қаҳвахона','Кафе'],['k-11','Соҳил','Набережная'],['k-17','Садбаргҳо','Розы'],['k-20','Шом','Вечер'],['k-24e','Рақс','Танец'],['k-25e','Ғуруб','Закат'],['g-stairs','Рӯзи мо','Наш день'],['g-rings','Ваъда','Обещание'],['g-dance','Рақси аввал','Первый танец'],['g-roof','Бо ҳам','Вместе']];
 const slides=document.getElementById('slides');
 slides.innerHTML=S.map(s=>`<figure class="slide"><img src="img/${s[0]}.jpg" alt="" loading="lazy"><figcaption><span lang="tg">${s[1]}</span><span lang="ru">${s[2]}</span></figcaption></figure>`).join('');
 const screen=document.getElementById('screen');let si=-1,timer=null;
@@ -540,7 +540,7 @@ document.getElementById('play').addEventListener('click',()=>{screen.classList.a
 document.getElementById('stop').addEventListener('click',stop);
 
 /* gallery */
-const G=['g-hero','k-d3','k-k3','k-10','k-13','k-17','k-20','k-24e','k-25','g-proposal','g-friends','g-stairs','g-rings','g-flowers','g-dance','dvd-table','g-roof'];
+const G=['g-hero','k-d4','k-k3','k-10','k-17','k-20','k-24e','k-25','g-proposal','g-friends','g-stairs','g-rings','g-flowers','g-dance','dvd-table','g-roof'];
 const strip=document.getElementById('strip');
 strip.innerHTML=G.map(g=>`<figure><img src="img/${g}.jpg" alt="" loading="lazy"></figure>`).join('');
 const step=d=>{const w=strip.clientWidth*.7;strip.scrollBy({left:d*w,behavior:reduce?'auto':'smooth'})};
