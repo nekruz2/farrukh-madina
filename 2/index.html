@@ -601,7 +601,7 @@ document.getElementById('play').addEventListener('click',()=>{screen.classList.a
 document.getElementById('stop').addEventListener('click',stop);
 
 /* gallery */
-const G=['g-hero','k-k3','k-10','k-17','k-20','k-24e','k-25','g-proposal','g-friends','g-stairs','g-rings','g-flowers','g-dance','dvd-table','g-roof'];
+const G=['g-hero','k-d4','k-k3','k-10','k-17','k-20','k-24e','k-25','g-proposal','g-friends','g-stairs','g-rings','g-flowers','g-dance','dvd-table','g-roof'];
 const strip=document.getElementById('strip');
 strip.innerHTML=G.map(g=>`<figure><img src="img/${g}.jpg" alt="" loading="lazy"></figure>`).join('');
 const step=d=>{const w=strip.clientWidth*.7;strip.scrollBy({left:d*w,behavior:reduce?'auto':'smooth'})};
